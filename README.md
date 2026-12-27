@@ -1,6 +1,8 @@
 # RAM Meter
 
-Shows how much memory your Mac is using, right in the menu bar, like `10.36 GB`. It adds up memory the same way as **Memory Used** in Activity Monitor and updates every two seconds.
+Shows how much memory your Mac is using, right in the menu bar, like `10.36 GB`. It counts memory the same way as **Memory Used** in Activity Monitor and updates every second.
+
+Activity Monitor itself updates every five seconds, so the two can differ for a moment. To see them move together, choose **View > Update Frequency > Very often (1 sec)** in Activity Monitor.
 
 It's one small file of code with no windows and no settings, so it uses very little memory itself.
 
